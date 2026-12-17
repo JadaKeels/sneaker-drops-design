@@ -3,3 +3,10 @@ GET /sneakers/1 -> 200
 POST /sneakers -> 201
 PUT /sneakers/1 -> 200
 DELETE /sneakers/1 -> 204
+
+GET /sneakers/999 -> 404
+Reason: Sneaker ID does not exist.
+POST /sneakers -> 400
+Reason: Request body contains invalid JSON.
+POST /sneakers -> 422
+Reason: New sneaker has a blank model.
